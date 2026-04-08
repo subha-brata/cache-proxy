@@ -1,0 +1,21 @@
+{
+  "name": "cache-proxy",
+  "version": "1.0.0",
+  "description": "Cache Proxy for server",
+  "main": "index.js",
+  "bin": {
+    "proxy": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.14.0",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "redis": "^5.11.0",
+    "yargs": "^17.7.2"
+  }
+}
